@@ -8,4 +8,4 @@ Frontend Engineer at OfBusiness, building B2B products with React, Next.js and T
 
 **Tech:** React, Next.js, TypeScript, JavaScript, Zustand, Redux, Tailwind CSS
 
-[Website](https://arsh459.github.io/) · [LinkedIn](https://www.linkedin.com/in/arsh-goyal-nitkkr/) · [Email](mailto:arshgoyal459@gmail.com)
+[Website](https://arshgoyal.dev) · [LinkedIn](https://www.linkedin.com/in/arsh-goyal-nitkkr/) · [Email](mailto:arshgoyal459@gmail.com)
