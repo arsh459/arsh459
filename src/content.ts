@@ -4,7 +4,7 @@ export const profile = {
   intro:
     "I build B2B products at OfBusiness in React, Next.js and TypeScript, and I care most about how fast they feel.",
   location: "Gurugram, India",
-  email: "arsh459@gmail.com",
+  email: "arshgoyal459@gmail.com",
   github: "https://github.com/arsh459",
   linkedin: "https://www.linkedin.com/in/arsh-goyal-nitkkr/",
 };
