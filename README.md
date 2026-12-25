@@ -1,6 +1,6 @@
-# arsh459.github.io
+# arshgoyal.dev
 
-My personal website, built with Next.js and TypeScript and exported as static files.
+My personal website, live at [arshgoyal.dev](https://arshgoyal.dev). Built with Next.js and TypeScript and exported as static files.
 
 ```bash
 npm install
