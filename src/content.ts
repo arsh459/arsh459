@@ -41,7 +41,8 @@ export const projects: Project[] = [
     name: "Real-time chat",
     summary:
       "A messaging app in the style of WhatsApp Web, with live conversations over WebSockets, sign-in, and image and document sharing.",
-    stack: "React, Redux, WebSockets, MongoDB",
+    stack: "React, Redux, Socket.IO, Spring Boot, PostgreSQL",
+    code: "https://github.com/arsh459/whatsapp",
   },
 ];
 
