@@ -1,17 +1,10 @@
-## Responsive Portfolio Website ✨
+# arsh459.github.io
 
-Responsive Portfolio Website Using HTML, CSS and JavaScript, with a beautiful user interface. 
-Website contains: 
-- Header 
-- Home
-- About
-- Skills
-- Qualification
-- Services
-- Portfolio
-- Project in mind
-- Testimonial
-- Contact
-- Footer 
+My personal website, built with Next.js and TypeScript and exported as static files.
 
+```bash
+npm install
+npm run dev
+```
 
+`npm run build` writes the site to `out/`, which is published from the `gh-pages` branch.
