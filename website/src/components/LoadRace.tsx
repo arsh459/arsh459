@@ -8,7 +8,8 @@ type LaneProps = {
   className: string;
 };
 
-const blocks = ["bar", "picture", "line", "line short", "tile", "tile", "tile"];
+const blocks = ["tile", "tile", "tile", "chart", "line", "line", "line short"];
+const bars = [38, 56, 47, 68, 92, 74];
 
 function Lane({ label, seconds, className }: LaneProps) {
   return (
@@ -24,7 +25,10 @@ function Lane({ label, seconds, className }: LaneProps) {
             key={index}
             className={block}
             style={{ "--at": (index + 1) / blocks.length } as CSSProperties}
-          />
+          >
+            {block === "chart" &&
+              bars.map((height) => <b key={height} style={{ "--h": `${height}%` } as CSSProperties} />)}
+          </i>
         ))}
       </div>
     </div>
@@ -35,17 +39,14 @@ export function LoadRace() {
   const [run, setRun] = useState(0);
 
   return (
-    <figure className="race">
+    <div className="panel">
       <div className="lanes" key={run} aria-hidden="true">
         <Lane label="Before" seconds={3.6} className="before" />
         <Lane label="After" seconds={1.8} className="after" />
       </div>
-      <figcaption>
-        <span>Moving an OfBusiness app to React and Zustand cut load time by about half. Slowed down here so you can see it.</span>
-        <button type="button" className="button dark" onClick={() => setRun((value) => value + 1)}>
-          Race again
-        </button>
-      </figcaption>
-    </figure>
+      <button type="button" className="button" onClick={() => setRun((value) => value + 1)}>
+        Race again
+      </button>
+    </div>
   );
 }

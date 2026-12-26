@@ -2,7 +2,7 @@ export const profile = {
   name: "Arsh Goyal",
   role: "Frontend engineer",
   intro:
-    "I build B2B products at OfBusiness in React, Next.js and TypeScript, and I care most about how fast they feel.",
+    "I build B2B products at OfBusiness in React, Next.js and TypeScript.",
   location: "Gurugram, India",
   email: "arshgoyal459@gmail.com",
   github: "https://github.com/arsh459",
@@ -21,6 +21,7 @@ export const jobs: Job[] = [
 ];
 
 export type Project = {
+  id: "board" | "chat";
   name: string;
   summary: string;
   stack: string;
@@ -31,13 +32,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "board",
     name: "ApplyTrail",
     summary:
-      "A job application tracker with a drag-and-drop board you can run entirely from the keyboard. Moves show instantly and undo themselves if the server says no.",
-    stack: "Next.js, TypeScript, Zustand, dnd-kit",
+      "A job application tracker that keeps every application on one board, from wishlist to offer. The board talks to its own Spring Boot API behind a gateway.",
+    stack: "Next.js, TypeScript, Spring Boot, PostgreSQL, Docker",
     status: "In progress",
   },
   {
+    id: "chat",
     name: "Real-time chat",
     summary:
       "A messaging app in the style of WhatsApp Web, with live conversations over WebSockets, sign-in, and image and document sharing.",

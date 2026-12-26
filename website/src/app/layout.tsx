@@ -6,17 +6,23 @@ import "./globals.css";
 
 const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken" });
 
+const title = `${profile.name}, ${profile.role.toLowerCase()}`;
+
 export const metadata: Metadata = {
-  title: `${profile.name}, ${profile.role.toLowerCase()}`,
+  metadataBase: new URL("https://arshgoyal.dev"),
+  title,
   description: profile.intro,
+  alternates: { canonical: "/" },
+  openGraph: { title, description: profile.intro, url: "/", siteName: profile.name, type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#9cbcff" },
-    { media: "(prefers-color-scheme: dark)", color: "#16224a" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#171717" },
   ],
 };
 

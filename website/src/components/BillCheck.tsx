@@ -13,7 +13,7 @@ export function BillCheck() {
   const mismatches = lines.filter((line) => line.ordered !== line.billed).length;
 
   return (
-    <div className={checked ? "bill checked" : "bill"}>
+    <div className={checked ? "panel checked" : "panel"}>
       <table>
         <caption>Sample bill</caption>
         <thead>
@@ -35,7 +35,7 @@ export function BillCheck() {
       </table>
       <div className="verdict">
         <p role="status">{checked ? `${mismatches} line doesn’t match the order` : "Not checked yet"}</p>
-        <button type="button" className="button dark" onClick={() => setChecked((value) => !value)}>
+        <button type="button" className="button" onClick={() => setChecked((value) => !value)}>
           {checked ? "Start over" : "Check the bill"}
         </button>
       </div>
