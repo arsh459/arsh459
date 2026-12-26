@@ -7,4 +7,4 @@ npm install
 npm run dev
 ```
 
-`npm run build` writes the site to `out/`, which is published from the `gh-pages` branch.
+Every push to `main` builds the site and publishes it to GitHub Pages. To build it locally, run `npm run build`, which writes the site to `out/`.
